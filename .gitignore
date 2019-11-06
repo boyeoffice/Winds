@@ -60,8 +60,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.*
 
 # System
 .DS_Store
@@ -101,4 +99,4 @@ sign.js
 *.p12
 app/latest.html
 #IDE
-.vscode
+config.bat
